@@ -26,14 +26,14 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Storage / uploaded files
-storage/uploads/
-storage/extracted/
-storage/processed/
+storage/uploads/*
+storage/extracted/*
+storage/processed/*
 backend/uploads/
 backend/storage/uploads/
 backend/storage/extracted/
 
-# Keep folder structure if needed
+# Keep folder structure
 !storage/.gitkeep
 !storage/uploads/.gitkeep
 !storage/extracted/.gitkeep
